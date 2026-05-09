@@ -14,7 +14,7 @@
 Transcriptum is a self-hosted web application designed for historians, archivists, and genealogical researchers working with scanned historical documents. It runs entirely on your local network — no cloud, no accounts, no subscriptions.
 
 **The core workflow:**
-1. Upload a scanned PDF (image-only, no text layer)
+1. Upload a scanned PDF (image-only, or pdf)
 2. Navigate page by page using the high-resolution viewer
 3. Manually transcribe the handwritten content into the sidebar editor
 4. Inject the transcription as an invisible text layer (PDF Text Rendering Mode 3) into the PDF
