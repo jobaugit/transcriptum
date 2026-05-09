@@ -1,0 +1,17 @@
+version: "3.9"
+
+services:
+  manuscriptum:
+    build: .
+    container_name: manuscriptum
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    volumes:
+      # Change the left-hand paths to your TrueNAS dataset or local folder.
+      # The right-hand paths (/data/...) must stay as-is — they match the app.
+      - ./data/uploads:/data/uploads
+      - ./data/outputs:/data/outputs
+      - ./data/meta:/data/meta
+    environment:
+      - PYTHONUNBUFFERED=1
