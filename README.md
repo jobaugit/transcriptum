@@ -251,7 +251,6 @@ MIT License — free to use, modify, and distribute.
 
 ## Screenshots
 
-## Screenshots
    ![Vista principal](screenshots/main.png)
 
 ---
